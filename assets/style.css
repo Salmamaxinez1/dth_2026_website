@@ -251,3 +251,8 @@ main li {
 .carouselArt h3 {
   color: var(--purple);
 }
+
+#totalCount {
+  align-self: center;
+  margin: 0;
+}
