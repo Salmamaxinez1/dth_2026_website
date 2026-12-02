@@ -2,8 +2,6 @@
 
 ## The unnoticed parts of using open source softwares
 
-To elaborate on the disadvantages of Open Source Software it is necessary to contrast the apparent advantages, and by analyzing them critically it would be possible to see what are the elements that initially seem positive but instead are taken for granted and represent a limitation for using it. 
-
 Open source works as an open space for other users to collaborate on the development of specific projects. It leads to the perception that open source works with a “community driven” perspective and that the elaboration of new implementations is a collaborative work, however this opens up the question about:
 
 
