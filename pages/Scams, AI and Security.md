@@ -17,16 +17,16 @@ Another factor is that the cost is relatively cheap, the use of AI becomes a wor
 
 - From a fake recruiter perspective: Someone poses as a recruiter implementing a fake hiring process which involves a take-home test or psychometric evaluation. By installing the program a malware gets incubated into the candidate’s laptop and is able to steal their logins.
 
-- From internal fake employees from the same company: AI technology is used to mimic the voices and appearances of senior executives and outside advisors, with the objective of convincing employees that they were participating in confidential corporate transactions
+- From internal fake employees at the same company: AI technology is used to mimic the voices and appearances of senior executives and outside advisors, with the objective of convincing employees that they were participating in confidential corporate transactions
 
 - From a fake candidate perspective: Candidates standing out among hundreds of applicants, the company invites this candidate to do a video interview. However the candidate used AI to mask his or her face, as who the company was expecting. 
 
 
 
-A real life example almost occurred in Denmark:
+A real life example in Denmark:
 
-Lars Sandahl Sørensen, CEO of the Confederation of Danish Industry, was a victim of the misuse of his identity through the use of AI. 
-The employee got contacted by people pretending to be the company’s CEO, in this case Lars Sandahl. With the use of AI voices and video, the call seemed legitimate. The employee was referred to lawyers, which also were AI-generated. The employee was requested to make bank transfers as part of the alleged transaction. This money intended to be transferred to accounts in Spain, Portugal, Greece, United Arab Emirate, Singapore and China. 
+Lars Sandahl Sørensen, CEO of the Confederation of Danish Industry (DI), was a victim of the misuse of his identity through the use of AI. 
+An employee from the DI got contacted by people pretending to be the company’s CEO, in this case Lars Sandahl. With the use of AI voices and video, the call seemed legitimate. The employee was referred to lawyers, which also were AI-generated. The employee was requested to make bank transfers as part of the alleged transaction they needed support. This money intended to be transferred to accounts in Spain, Portugal, Greece, United Arab Emirate, Singapore and China. 
 
 ## Which characters are involved in the DI case and what they do?
 
@@ -39,13 +39,14 @@ The way how AI has changed this is by providing legitimacy, since the impersonat
 
 ## How to prevent and what this cause?
 
-* Be critical, tracking which are the official platforms of communications from the companies. While LinkedIn is a legitimate platform whose purpose is to consolidate interactions with employees and recruiters, it is necessary to reflect when a recruiter or a candidate wants to interact in another platform outside this ecosystem, since this provides them more data and access. 
+* Be critical, tracking which are the official platforms of communications from the companies. LinkedIn is a legitimate platform whose purpose is to consolidate interactions with employees and recruiters, it is necessary to reflect when a recruiter or a candidate wants to interact in another platform outside this ecosystem, since this provides them more data and access. 
 
-* Tracking which are the official platforms of communications from the companies. While LinkedIn is a legitimate platform whose purpose is to consolidate interactions with employees and recruiters, it is necessary to reflect when a recruiter or a candidate wants to interact in another platform outside this ecosystem, since this provides them more data and access. 
+* Adding in person or identity-verified steps, which involve in person interview and anti-cheating security methods.
 
-Adding in person or identity-verified steps, which involve in person interview and anti-cheating security methods.
 
-Recruiters and personal information can be as well hard to follow since there is data protection for sensitive information, which may lead to a gap in who is easier to track. 
+Nonetheless there exist consequences on doing the previous: 
+
+Recruiters and their personal information can be  hard to follow since there is data protection for sensitive information, which may lead to a gap in who is easier to track. 
 Finally the challenge that in person interviews leads is the challenge of mobility since not all candidates are able to move around and engage into an in person interaction as time and space become limited to movement when you are not even in the same city or even country. The aspect of identity verified steps involves softwares which are also vulnerable for these attacks, which would need constant improvement and maybe even an investment. 
 
 
