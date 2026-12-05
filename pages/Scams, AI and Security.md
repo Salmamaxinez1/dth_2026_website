@@ -46,8 +46,11 @@ The way how AI has changed this is by providing legitimacy, since the impersonat
 
 Nonetheless there exist consequences on doing the previous: 
 
-Recruiters and their personal information can be  hard to follow since there is data protection for sensitive information, which may lead to a gap in who is easier to track. 
-Finally the challenge that in person interviews leads is the challenge of mobility since not all candidates are able to move around and engage into an in person interaction as time and space become limited to movement when you are not even in the same city or even country. The aspect of identity verified steps involves softwares which are also vulnerable for these attacks, which would need constant improvement and maybe even an investment. 
+* Recruiters and their personal information can be  hard to follow since there is data protection for sensitive information, which may lead to a gap in who is easier to track. 
+
+* Tracking the official websites and communications will require a thorough research and investment of time, in contrast to perfomirng an interview where it is inly necessary to assist and not think if they people you are talking with are who they claim to be. 
+
+* Finally the challenge that in person interviews leads is the challenge of mobility since not all candidates are able to move around and engage into an in person interaction as time and space become limited to movement when you are not even in the same city or even country. The aspect of identity verified steps involves softwares which are also vulnerable for these attacks, which would need constant improvement and maybe even an investment. 
 
 
 
