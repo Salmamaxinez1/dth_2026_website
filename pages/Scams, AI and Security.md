@@ -17,7 +17,7 @@ Another factor is that the cost is relatively cheap, the use of AI becomes a wor
 
 - From a fake recruiter perspective: Someone poses as a recruiter implementing a fake hiring process which involves a take-home test or psychometric evaluation. By installing the program a malware gets incubated into the candidate’s laptop and is able to steal their logins.
 
-- From internal fake employees at the same company: AI technology is used to mimic the voices and appearances of senior executives and outside advisors, with the objective of convincing employees that they were participating in confidential corporate transactions
+- From internal fake employees at the same company: AI technology is used to mimic the voices and appearances of senior executives and outside advisors, with the objective of convincing employees that they were participating in confidential corporate transactions.
 
 - From a fake candidate perspective: Candidates standing out among hundreds of applicants, the company invites this candidate to do a video interview. However the candidate used AI to mask his or her face, as who the company was expecting. 
 
@@ -41,14 +41,14 @@ The way how AI has changed this is by providing legitimacy, since the impersonat
 
 * Be critical, tracking which are the official platforms of communications from the companies. LinkedIn is a legitimate platform whose purpose is to consolidate interactions with employees and recruiters, it is necessary to reflect when a recruiter or a candidate wants to interact in another platform outside this ecosystem, since this provides them more data and access. 
 
-* Adding in person or identity-verified steps, which involve in person interview and anti-cheating security methods.
+* Adding in person or identity-verified steps, which involve in person interviews and anti-cheating security methods.
 
 
 Nonetheless there exist consequences on doing the previous: 
 
 * Recruiters and their personal information can be  hard to follow since there is data protection for sensitive information, which may lead to a gap in who is easier to track. 
 
-* Tracking the official websites and communications will require a thorough research and investment of time, in contrast to perfomirng an interview where it is inly necessary to assist and not think if they people you are talking with are who they claim to be. 
+* Tracking the official websites and communications will require a thorough research and investment of time, in contrast to perfomirng an interview where it is only necessary to assist and not think if they people you are talking with are who they claim to be. 
 
 * Finally the challenge that in person interviews leads is the challenge of mobility since not all candidates are able to move around and engage into an in person interaction as time and space become limited to movement when you are not even in the same city or even country. The aspect of identity verified steps involves softwares which are also vulnerable for these attacks, which would need constant improvement and maybe even an investment. 
 
