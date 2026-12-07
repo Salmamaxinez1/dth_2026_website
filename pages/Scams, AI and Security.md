@@ -34,6 +34,7 @@ An employee from the DI got contacted by people pretending to be the company’s
 - The employee was able to react critically to the request and used internal control mechanisms to flag the incident. 
 - The attackers created a fake account with the CEO’s name which was used for the fraud attempt.
 
+## What has AI changed?
 
 The way how AI has changed this is by providing legitimacy, since the impersonation has become more convincing as they appear to have formal credentials such as recruitment platforms approval. The other aspect is the possibility to make the use of fake faces, this is a tool that creates an environment where asking for access to the applicant information can be trusted and there is no need to be suspicious. 
 
